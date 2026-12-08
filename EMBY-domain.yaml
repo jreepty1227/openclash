@@ -27,9 +27,9 @@ payload:
   - DOMAIN,tv.micu.hk
   - DOMAIN,tv1.micu.hk
   - DOMAIN,local.loseremby.org
-  - DOMAIN-SUFFIX,v.pdtvs.com
-  - DOMAIN-SUFFIX,d.pdtvs.com
-  - DOMAIN-SUFFIX,m.pdtvs.com
+  - DOMAIN-SUFFIX,ct.pdtvs.com
+  - DOMAIN-SUFFIX,cu.pdtvs.com
+  - DOMAIN-SUFFIX,cm.pdtvs.com
   - DOMAIN,gf115.emby.moe
   - DOMAIN-SUFFIX,cmecloud.cn
   - DOMAIN-SUFFIX,139.com
